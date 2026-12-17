@@ -1,0 +1,12 @@
+.git
+.gitignore
+.gradle
+build/
+.idea
+.vscode
+.env
+.env.*
+*.log
+logs/
+*.iml
+HELP.md
